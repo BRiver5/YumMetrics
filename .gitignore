@@ -1,0 +1,26 @@
+# Python / backend
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.db
+backend/*.db-journal
+*.pyc
+
+# Node / mobile
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+mobile/npm-debug.*
+mobile/android/
+mobile/ios/
+
+# Env
+.env
+mobile/.env
+
+# Release staging (AAB, signing-adjacent files, store listing text)
+release/
+
+# OS
+.DS_Store
+Thumbs.db
